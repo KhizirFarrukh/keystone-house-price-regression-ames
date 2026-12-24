@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Data: download locally, never commit (size and licence terms)
+data/
+*.zip
+*.tar
+*.tar.gz
+*.parquet
+
+# Models and experiment outputs
+models/
+checkpoints/
+artifacts/
+outputs/
+runs/
+wandb/
+mlruns/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.tflite
+*.h5
+*.joblib
+*.pkl
+*.safetensors
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+kaggle.json
+*.pem
+*.key
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
