@@ -1,0 +1,80 @@
+column,treated_as,feature_absent,value_unknown
+ms_subclass,category,0,0
+ms_zoning,category,0,0
+lot_frontage,number,0,490
+lot_area,number,0,0
+street,category,0,0
+alley,category,2732,0
+lot_shape,ordered words,0,0
+land_contour,category,0,0
+utilities,category,0,0
+lot_config,category,0,0
+land_slope,ordered words,0,0
+neighborhood,category,0,0
+condition_1,category,0,0
+condition_2,category,0,0
+bldg_type,category,0,0
+house_style,category,0,0
+overall_qual,number,0,0
+overall_cond,number,0,0
+year_built,number,0,0
+year_remod_add,number,0,0
+roof_style,category,0,0
+roof_matl,category,0,0
+exterior_1st,category,0,0
+exterior_2nd,category,0,0
+mas_vnr_type,category,1752,23
+mas_vnr_area,number,0,23
+exter_qual,ordered words,0,0
+exter_cond,ordered words,0,0
+foundation,category,0,0
+bsmt_qual,ordered words,79,1
+bsmt_cond,ordered words,79,1
+bsmt_exposure,ordered words,79,4
+bsmtfin_type_1,ordered words,79,1
+bsmtfin_sf_1,number,0,1
+bsmtfin_type_2,ordered words,79,2
+bsmtfin_sf_2,number,0,1
+bsmt_unf_sf,number,0,1
+total_bsmt_sf,number,0,1
+heating,category,0,0
+heating_qc,ordered words,0,0
+central_air,ordered words,0,0
+electrical,category,0,1
+1st_flr_sf,number,0,0
+2nd_flr_sf,number,0,0
+low_qual_fin_sf,number,0,0
+gr_liv_area,number,0,0
+bsmt_full_bath,number,0,2
+bsmt_half_bath,number,0,2
+full_bath,number,0,0
+half_bath,number,0,0
+bedroom_abvgr,number,0,0
+kitchen_abvgr,number,0,0
+kitchen_qual,ordered words,0,0
+totrms_abvgrd,number,0,0
+functional,ordered words,0,0
+fireplaces,number,0,0
+fireplace_qu,ordered words,1422,0
+garage_type,category,157,0
+garage_yr_blt,number,0,159
+garage_finish,ordered words,157,2
+garage_cars,number,0,1
+garage_area,number,0,1
+garage_qual,ordered words,158,1
+garage_cond,ordered words,158,1
+paved_drive,ordered words,0,0
+wood_deck_sf,number,0,0
+open_porch_sf,number,0,0
+enclosed_porch,number,0,0
+3ssn_porch,number,0,0
+screen_porch,number,0,0
+pool_area,number,0,0
+pool_qc,ordered words,2917,0
+fence,category,2358,0
+misc_feature,category,2824,0
+misc_val,number,0,0
+mo_sold,number,0,0
+yr_sold,number,0,0
+sale_type,category,0,0
+sale_condition,category,0,0

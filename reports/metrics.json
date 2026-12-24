@@ -1,0 +1,346 @@
+{
+  "data": {
+    "sales": 2930,
+    "train": 2344,
+    "test": 586,
+    "median_price": 160000.0,
+    "cells_feature_absent": 15030,
+    "cells_unknown": 719
+  },
+  "device": "cuda",
+  "cross_validation": {
+    "median": {
+      "rmsle": 0.4089041574029606,
+      "mean_error_dollars": 56287.56942085598,
+      "median_error_percent": 24.33763021932247,
+      "rmsle_std": 0.023882685188275982
+    },
+    "ridge": {
+      "rmsle": 0.11723065598624341,
+      "mean_error_dollars": 14136.877208247603,
+      "median_error_percent": 5.763481843113742,
+      "rmsle_std": 0.010868904640236677
+    },
+    "lasso": {
+      "rmsle": 0.11705454442219212,
+      "mean_error_dollars": 14095.507027692944,
+      "median_error_percent": 5.7750344117396635,
+      "rmsle_std": 0.011090574459043814
+    },
+    "xgboost": {
+      "rmsle": 0.11254236848580199,
+      "mean_error_dollars": 12784.053876999778,
+      "median_error_percent": 5.114798562597836,
+      "rmsle_std": 0.01407005381838512
+    },
+    "catboost": {
+      "rmsle": 0.11988455479642288,
+      "mean_error_dollars": 13963.99124497439,
+      "median_error_percent": 5.6992675570235685,
+      "rmsle_std": 0.011419964629200623
+    },
+    "stack": {
+      "rmsle": 0.11098980111428165,
+      "mean_error_dollars": 12711.883143181218,
+      "median_error_percent": 5.108479073007049,
+      "rmsle_std": 0.011983170231324678
+    }
+  },
+  "gap_to_best": {
+    "median": {
+      "gap": 0.2979143562886789,
+      "standard_error": 0.008932314723726313
+    },
+    "ridge": {
+      "gap": 0.0062408548719617265,
+      "standard_error": 0.0022678494102985657
+    },
+    "lasso": {
+      "gap": 0.00606474330791044,
+      "standard_error": 0.0021269024543324844
+    },
+    "xgboost": {
+      "gap": 0.001552567371520347,
+      "standard_error": 0.0021499168610517264
+    },
+    "catboost": {
+      "gap": 0.008894753682141222,
+      "standard_error": 0.0018539435846912152
+    },
+    "stack": {
+      "gap": 0.0,
+      "standard_error": 0.0
+    }
+  },
+  "chosen": "xgboost",
+  "stack_weights": null,
+  "test": {
+    "rmsle": 0.12626074203065812,
+    "mean_error_dollars": 12747.892216975772,
+    "median_error_percent": 4.73799548752102,
+    "median_model": {
+      "rmsle": 0.4082560973888807,
+      "mean_error_dollars": 55230.75767918089,
+      "median_error_percent": 24.528301886792537
+    },
+    "without_very_large": {
+      "houses": 584,
+      "rmsle": 0.12300798773983601,
+      "mean_error_dollars": 12246.295824704026,
+      "median_error_percent": 4.728716414615549
+    },
+    "range_half_width_percent": 16.586160087836465,
+    "range_target_coverage": 0.9,
+    "range_coverage": 0.9061433447098977,
+    "range_coverage_by_price": {
+      "under $100k": {
+        "houses": 46,
+        "coverage": 0.6739130434782609
+      },
+      "$100k and over": {
+        "houses": 540,
+        "coverage": 0.9259259259259259
+      }
+    },
+    "largest_miss": {
+      "price": 12788.999999999996,
+      "estimate": 52269.791832692696,
+      "rmsle_without_it": 0.1121650635309153
+    }
+  },
+  "errors_by_price": [
+    {
+      "group": "$100k-150k",
+      "houses": 817,
+      "median_error_percent": 4.643485500429613,
+      "median_bias_percent": 0.38886056134549163
+    },
+    {
+      "group": "$150k-200k",
+      "houses": 638,
+      "median_error_percent": 4.2950967088965,
+      "median_bias_percent": -0.5593291057681012
+    },
+    {
+      "group": "$200k-300k",
+      "houses": 505,
+      "median_error_percent": 5.323653675975634,
+      "median_bias_percent": -1.0906858997840045
+    },
+    {
+      "group": "over $300k",
+      "houses": 180,
+      "median_error_percent": 6.207770981462719,
+      "median_bias_percent": -3.232931233582001
+    },
+    {
+      "group": "under $100k",
+      "houses": 204,
+      "median_error_percent": 11.468807540041464,
+      "median_bias_percent": 7.826593167078052
+    }
+  ],
+  "errors_by_neighborhood": [
+    {
+      "group": "Blmngtn",
+      "houses": 23,
+      "median_error_percent": 7.017104461333718,
+      "median_bias_percent": -2.7472279566428823
+    },
+    {
+      "group": "Blueste",
+      "houses": 7,
+      "median_error_percent": 1.9074828830730706,
+      "median_bias_percent": -1.0082901132668358
+    },
+    {
+      "group": "BrDale",
+      "houses": 24,
+      "median_error_percent": 4.922269876534469,
+      "median_bias_percent": 0.4160113350482569
+    },
+    {
+      "group": "BrkSide",
+      "houses": 89,
+      "median_error_percent": 5.992591297182886,
+      "median_bias_percent": -1.9326782769800648
+    },
+    {
+      "group": "ClearCr",
+      "houses": 38,
+      "median_error_percent": 5.621851900282625,
+      "median_bias_percent": -2.5931048746406797
+    },
+    {
+      "group": "CollgCr",
+      "houses": 202,
+      "median_error_percent": 3.509506246674939,
+      "median_bias_percent": 0.6185548643537144
+    },
+    {
+      "group": "Crawfor",
+      "houses": 84,
+      "median_error_percent": 7.203096324305544,
+      "median_bias_percent": -0.24797268296741531
+    },
+    {
+      "group": "Edwards",
+      "houses": 156,
+      "median_error_percent": 7.96524794311817,
+      "median_bias_percent": 0.664675342952267
+    },
+    {
+      "group": "Gilbert",
+      "houses": 133,
+      "median_error_percent": 3.425664405377847,
+      "median_bias_percent": 0.24110809106861808
+    },
+    {
+      "group": "Greens",
+      "houses": 7,
+      "median_error_percent": 5.956960545092123,
+      "median_bias_percent": -5.401189570166965
+    },
+    {
+      "group": "GrnHill",
+      "houses": 1,
+      "median_error_percent": 36.50773077273391,
+      "median_bias_percent": -36.50773077273391
+    },
+    {
+      "group": "IDOTRR",
+      "houses": 74,
+      "median_error_percent": 8.077300787925228,
+      "median_bias_percent": -2.068534547401565
+    },
+    {
+      "group": "MeadowV",
+      "houses": 30,
+      "median_error_percent": 6.264874274180519,
+      "median_bias_percent": 3.7439422444388972
+    },
+    {
+      "group": "Mitchel",
+      "houses": 92,
+      "median_error_percent": 6.145149007488541,
+      "median_bias_percent": 1.211469834422404
+    },
+    {
+      "group": "NAmes",
+      "houses": 353,
+      "median_error_percent": 4.897517281556223,
+      "median_bias_percent": -0.5105025752053842
+    },
+    {
+      "group": "NPkVill",
+      "houses": 18,
+      "median_error_percent": 2.685975807440461,
+      "median_bias_percent": 0.21876577507281014
+    },
+    {
+      "group": "NWAmes",
+      "houses": 103,
+      "median_error_percent": 5.256337083705969,
+      "median_bias_percent": -0.020813439347996416
+    },
+    {
+      "group": "NoRidge",
+      "houses": 53,
+      "median_error_percent": 5.14255221550902,
+      "median_bias_percent": -2.8169993461028775
+    },
+    {
+      "group": "NridgHt",
+      "houses": 138,
+      "median_error_percent": 4.810005052574279,
+      "median_bias_percent": 0.4873009486243407
+    },
+    {
+      "group": "OldTown",
+      "houses": 202,
+      "median_error_percent": 7.1199694383131025,
+      "median_bias_percent": 0.39004423282944156
+    },
+    {
+      "group": "SWISU",
+      "houses": 34,
+      "median_error_percent": 8.867549480091656,
+      "median_bias_percent": 0.16810306820548127
+    },
+    {
+      "group": "Sawyer",
+      "houses": 116,
+      "median_error_percent": 4.0726028087826665,
+      "median_bias_percent": -1.3798639278351388
+    },
+    {
+      "group": "SawyerW",
+      "houses": 100,
+      "median_error_percent": 3.9628797124104715,
+      "median_bias_percent": 0.4323160867412728
+    },
+    {
+      "group": "Somerst",
+      "houses": 148,
+      "median_error_percent": 4.63085254029834,
+      "median_bias_percent": -1.1104962899329809
+    },
+    {
+      "group": "StoneBr",
+      "houses": 41,
+      "median_error_percent": 6.783480815805366,
+      "median_bias_percent": -3.604357875955886
+    },
+    {
+      "group": "Timber",
+      "houses": 58,
+      "median_error_percent": 6.167752511668413,
+      "median_bias_percent": 0.9459537296539203
+    },
+    {
+      "group": "Veenker",
+      "houses": 20,
+      "median_error_percent": 4.249501236822044,
+      "median_bias_percent": -1.9046899303169207
+    }
+  ],
+  "very_large_houses": {
+    "very_large_houses": 3,
+    "trained_with": 0.11034608122944993,
+    "trained_without": 0.11018368186241286
+  },
+  "sold_in_2010": {
+    "train": 2589,
+    "test": 341,
+    "rmsle": 0.14073451111911395,
+    "mean_error_dollars": 13273.184957494519,
+    "median_error_percent": 5.52721237179481
+  },
+  "average_effect_percent": {
+    "House size": 12.69078254699707,
+    "Overall quality": 7.095456123352051,
+    "Age and remodeling": 4.804503917694092,
+    "Kitchen and bathrooms": 3.609001636505127,
+    "Basement": 2.9344558715820312,
+    "Garage and driveway": 2.404510974884033,
+    "Lot": 2.228069305419922,
+    "Fireplace": 2.1176934242248535,
+    "Exterior finish": 2.0237088203430176,
+    "Condition and upkeep": 1.8975019454956055,
+    "Neighborhood and location": 1.6949892044067383,
+    "Heating and cooling": 1.3627409934997559,
+    "Sale timing and terms": 1.2012481689453125,
+    "Porch, pool and extras": 1.1724472045898438,
+    "Building type and style": 0.48493146896362305
+  },
+  "fit_seconds": {
+    "xgboost": {
+      "cpu": 1.281260099960491,
+      "cuda": 1.3691492999787442
+    },
+    "catboost": {
+      "cpu": 1.3985272000427358,
+      "cuda": 9.371108499995898
+    }
+  }
+}
